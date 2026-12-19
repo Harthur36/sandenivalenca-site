@@ -136,3 +136,11 @@ footer p{margin:0}
 .tabela caption{text-align:left;font:500 12px/1 var(--font-label);letter-spacing:.14em;text-transform:uppercase;color:var(--color-sage-text);padding-bottom:10px}
 .tabela th,.tabela td{text-align:left;padding:8px 12px;border-bottom:1px solid #E3D6C4}
 .tabela th{font-weight:600}
+/* Layout alternado (Nossa história) */
+.hist-wrap{max-width:1040px}
+.alt{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center;margin:clamp(40px,7vw,80px) 0}
+.alt figure{margin:0}
+.alt img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.alt.inv figure{order:2}
+.alt h2{margin-top:0}
+@media (max-width:720px){.alt{grid-template-columns:1fr;gap:20px}.alt.inv figure{order:0}.alt img{aspect-ratio:4/5}}
