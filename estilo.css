@@ -3,7 +3,7 @@
   --color-bg:#F6EFE4;--color-dark:#261C16;--color-accent:#B5653E;--color-accent-strong:#9A5232;
   --color-accent-light:#C47046;--color-sage:#7A8A70;--color-sage-text:#5E6B55;--color-mute:#6B5B4E;
   --font-logo:"Playfair Display",Georgia,serif;--font-display:"Cormorant Garamond",Georgia,serif;
-  --font-label:"Montserrat",system-ui,sans-serif;--font-body:"Inter Tight",system-ui,sans-serif;
+  --font-label:"Montserrat",system-ui,sans-serif;--font-body:"Manrope",system-ui,sans-serif;
   --xs:8px;--sm:16px;--md:24px;--lg:40px;--xl:64px;--radius-sm:2px;--container-max:720px;
   color-scheme:light;
 }
